@@ -1,8 +1,8 @@
 // Define Variables
-let myName = "Felicity";
-let myEmail = "fejackson@oru.edu";
-let title = "Professor";
-let experience = "Helpdesk, Software Dev, and Teacher";
+let myName = "Obinna Amadi";
+let myEmail = "obinnaamadie@oru.edu";
+let title = "Student";
+let experience = "Helpdesk, AI Dev, ORU IT";
 let education = "Oral Roberts University";
 //let skills = ["HTML", "CSS", "JavaScript", "Python", "Java", "C++"];
 
